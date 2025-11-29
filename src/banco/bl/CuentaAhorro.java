@@ -6,7 +6,13 @@ public class CuentaAhorro extends Cuenta {
     public CuentaAhorro(String numeroCuenta, double saldoInicial, double porcentajeInteres) {
         super(numeroCuenta, Math.max(saldoInicial, 100.0));
         this.porcentajeInteres = porcentajeInteres;
+
     }
+
+    public double getPorcentajeInteres() {
+        return porcentajeInteres;
+    }
+
 
     @Override
     public boolean depositar(double monto) {

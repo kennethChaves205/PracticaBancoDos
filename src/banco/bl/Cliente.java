@@ -10,6 +10,13 @@ public class Cliente {
     private String profesion;
     private String direccion;
     private String contrasenia;
+    public char getSexo() { return sexo; }
+    public String getCorreoElectronico() { return correoElectronico; }
+    public String getProfesion() { return profesion; }
+    public String getDireccion() { return direccion; }
+    public String getContrasenia() { return contrasenia; }
+
+
 
     private ArrayList<Cuenta> cuentas;
 
@@ -38,5 +45,7 @@ public class Cliente {
         double total = 0;
         for (Cuenta c : cuentas) total += c.getSaldo();
         return total;
+
+
     }
 }

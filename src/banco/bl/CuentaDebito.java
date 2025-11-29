@@ -8,6 +8,11 @@ public class CuentaDebito extends Cuenta {
         this.porcentajeInteres = porcentajeInteres;
     }
 
+    public double getPorcentajeInteres() {
+        return porcentajeInteres;
+    }
+
+
     @Override
     public boolean depositar(double monto) {
         if (!isActiva() || monto <= 0) return false;

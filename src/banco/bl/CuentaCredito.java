@@ -10,6 +10,11 @@ public class CuentaCredito extends Cuenta {
         this.tipo = tipo;
     }
 
+    public double getLimiteCredito() {
+        return limiteCredito;
+    }
+
+
     @Override
     public boolean depositar(double monto) {
         // Las cuentas de crédito no admiten depósitos
